@@ -21,6 +21,30 @@ The methodology proposed in this guide can be used to facilitate the following s
 -   **Test Execution and Documentation:** The catalog of test cases acts as a guideline for testers during the active test (phase 4 of the BSI model ([source][bsi_pentest])). Depending on the test scope and test perspective, applicable test cases are defined, which have to be performed during the test. Thus, the test catalog can be used as a checklist to ensure that all mandatory tests were performed. It also allows to transparently document the test procedure in a reproducible manner during phase 5, due to the fact that performed test cases can be referenced in the report.
 
 
+## Selected Testing Techniques
+
+The following testing techniques can be applied to different components of an IoT device and are not restricted to individual test cases. The selection of suitable techniques depends on the device architecture, the agreed test scope and the access levels defined by the attacker model.
+
+### Fuzzing
+
+Fuzzing is a testing technique in which automatically generated or modified input data is supplied to a target to identify unexpected behaviour ([source][owasp_fuzzing]).
+
+In the context of IoT device penetration testing, fuzzing can be applied to components that process input from potentially untrustworthy sources, including firmware, data exchange services, internal interfaces and wireless interfaces.
+
+Test inputs can be generated using different approaches:
+
+- **Mutation-based fuzzing:** Existing input data is modified to produce variations of the original input.
+- **Generation-based fuzzing:** Test inputs are generated based on knowledge of the expected data format or protocol.
+
+Where suitable instrumentation is available, coverage-guided fuzzing can use feedback about executed code paths to guide the generation of subsequent test inputs.
+
+During testing, the behaviour of the target should be monitored for unexpected responses, crashes, hangs, resource exhaustion and unintended state changes. Identified anomalies should be investigated to determine their security relevance.
+
+Since fuzzing may affect the availability or physical behaviour of an IoT device, testing should be performed under controlled conditions within the agreed test scope. Appropriate monitoring, isolation and recovery mechanisms should be considered, particularly when testing devices that interact with physical systems.
+
+Relevant findings should be documented in a reproducible manner and associated with the applicable test cases, particularly those within the Input Validation (`ISTG-*-INPV`) category.
+
+The absence of detected anomalies does not demonstrate the absence of vulnerabilities. Fuzzing should therefore complement other applicable testing techniques.
 
 ## Description of the Hierarchic Structure
 
