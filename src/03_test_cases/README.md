@@ -8,7 +8,7 @@
 
    3.3.1. [Installed Firmware (ISTG-FW[INST])](./firmware/installed_firmware.md)
 
-   3.3.1. [Firmware Update Mechnanism (ISTG-FW[UPDT])](./firmware/firmware_update_mechanism.md)
+   3.3.2. [Firmware Update Mechanism (ISTG-FW[UPDT])](./firmware/firmware_update_mechanism.md)
 
 3.4. [**Data Exchange Services (ISTG-DES)**](./data_exchange_services/README.md)
 

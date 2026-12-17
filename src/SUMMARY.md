@@ -18,7 +18,7 @@
   - [Memory (ISTG-MEM)](./03_test_cases/memory/README.md)
   - [Firmware (ISTG-FW)](./03_test_cases/firmware/README.md)
     - [Installed Firmware (ISTG-FW[INST])](./03_test_cases/firmware/installed_firmware.md)
-    - [Firmware Update Mechnanism (ISTG-FW[UPDT])](./03_test_cases/firmware/firmware_update_mechanism.md)
+    - [Firmware Update Mechanism (ISTG-FW[UPDT])](./03_test_cases/firmware/firmware_update_mechanism.md)
   - [Data Exchange Services (ISTG-DES)](./03_test_cases/data_exchange_services/README.md)
   - [Internal Interfaces (ISTG-INT)](./03_test_cases/internal_interfaces/README.md)
     - [Inter-Integrated Circuit (ISTG-INT[I2C])](./03_test_cases/internal_interfaces/inter_integrated_circuit.md)
@@ -27,5 +27,5 @@
   - [Wireless Interfaces (ISTG-WRLS)](./03_test_cases/wireless_interfaces/README.md)
   - [User Interfaces (ISTG-UI)](./03_test_cases/user_interfaces/README.md)
 
-[Acknowlegdements](./acknowledgements.md)
+[Acknowledgements](./acknowledgements.md)
 [License](./LICENSE.md)
